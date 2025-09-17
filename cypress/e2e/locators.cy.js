@@ -14,7 +14,7 @@ describe('Test Suite', () => {
         tag class atrribute syntax : class[attribute='value']
 
 
-        Here when we use this selectors with tag, that is optional for examble "input#idName" or "#idName"
+        Here, when we use this selectors with tag is optional, For examble : "input #idName" or "#idName"
 
 
         ID                   : cy.get('#textbox')
@@ -44,10 +44,6 @@ describe('Test Suite', () => {
         cy.xpath('/html/body/div[1]/ul/li[2]/a') = absolute Xpath
 
         cy.xpath('//input[@id='username']')      = relative Xpath
-
-        Need to learn about the support folder and files like e2e and commands and understand why we need to add this package to it ?
-        Need to learn about how to file multiple elements and interact with that ?
-
          */
     })
 })

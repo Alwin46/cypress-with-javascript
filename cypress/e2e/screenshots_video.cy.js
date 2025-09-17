@@ -16,14 +16,3 @@ module.exports = defineConfig({
 }); */
 
 
-/*
-
-/ home / alwin / Pictures / Screenshots / Screenshot from 2025-07 - 23 12 - 56 - 01.png
-
-/ home / alwin / Pictures / Screenshots / Screenshot from 2025-07 - 23 12 - 56 - 25.png
-
-/ home / alwin / Pictures / Screenshots / Screenshot from 2025-07 - 23 12 - 58 - 21.png
-
-*/
-
-
