@@ -1,7 +1,17 @@
 
+/*
+cy.get('#outside-btn').click();          // Outside element
+
+cy.frameLoaded('#myIframe');             // Load iframe
+cy.iframe().find('#inside-btn').click(); // Inside iframe
+
+cy.get('#outside-text').should('be.visible');  // Outside DOM
+
+// Now go back inside the iframe again
+cy.iframe().find('#another-inside-btn').click();
+*/
 
 describe('Test Suite', () => {
-
 
     //Using iframe plug in
 
